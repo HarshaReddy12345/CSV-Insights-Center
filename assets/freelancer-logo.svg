@@ -1,0 +1,31 @@
+<svg width="240" height="160" viewBox="0 0 240 160" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="waveGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#f9a602"/>
+      <stop offset="50%" stop-color="#0b84ff"/>
+      <stop offset="100%" stop-color="#f9a602"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="100%" y1="50%" x2="0%" y2="50%">
+      <stop offset="0%" stop-color="#0b63ff"/>
+      <stop offset="50%" stop-color="#00a4d6"/>
+      <stop offset="100%" stop-color="#fbb040"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#0b3355" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)" transform="translate(10 20)">
+    <rect width="220" height="120" rx="18" fill="#ffffff"/>
+    <g transform="translate(20 20) scale(0.9)">
+      <path d="M0 40 C20 10 60 10 80 40 C100 70 140 70 160 40 C180 10 220 10 240 40 C220 70 180 70 160 40 C140 10 100 10 80 40 C60 70 20 70 0 40 Z"
+            fill="url(#waveGrad)"/>
+      <path d="M0 40 C20 70 60 70 80 40 C100 10 140 10 160 40 C180 70 220 70 240 40 C220 10 180 10 160 40 C140 70 100 70 80 40 C60 10 20 10 0 40 Z"
+            fill="url(#waveGrad2)" opacity="0.9"/>
+      <g font-family="Inter, 'Segoe UI', sans-serif" font-weight="700" text-anchor="middle">
+        <text x="120" y="115" font-size="34" fill="#0074c0">FREELANCER</text>
+        <text x="120" y="140" font-size="16" fill="#d46b07" letter-spacing="4">HARSHA'S APP</text>
+      </g>
+    </g>
+  </g>
+</svg>
+

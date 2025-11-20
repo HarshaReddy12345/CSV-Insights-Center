@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Focus Analytics - Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="page">
+    <div class="overlay"></div>
+    <div class="card" role="main" aria-label="Login form">
+      <img src="./assets/freelancer-logo.svg" alt="Focus Analytics Logo" class="logo" />
+
+      <h1 class="heading">Welcome Back</h1>
+      <p class="subheading">
+        Sign in to access <strong>Focus Analytics</strong>
+      </p>
+
+      <form id="loginForm" novalidate>
+        <label for="username" class="visually-hidden">Username</label>
+        <input id="username" type="text" placeholder="Username" required autocomplete="username" />
+
+        <label for="password" class="visually-hidden">Password</label>
+        <input id="password" type="password" placeholder="Password" required autocomplete="current-password" />
+
+        <button id="submitBtn" type="submit" disabled>Sign In</button>
+      </form>
+
+      <p id="errorMsg" class="error" style="display:none;"></p>
+
+      <p class="footerText">
+        Forgot your password? <a href="#" class="link">Reset it</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- Correct JS file reference -->
+  <script src="LoginJS.js"></script>
+</body>
+</html>
